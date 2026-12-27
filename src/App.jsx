@@ -29,10 +29,10 @@ async function postJson(url, body) {
 function Header({ onRegister, onLookup, admin = false }) {
   return (
     <header className="site-header">
-      <a className="brand" href="https://apple-club-epi.lovable.app/" aria-label="Apple Club EPI home">
+      <div className="brand" aria-label="Apple Club EPI">
         <span className="brand-mark"><span>Ａ</span></span>
         <span className="brand-copy"><strong>APPLE CLUB</strong><small>EPI DIGITAL SCHOOL</small></span>
-      </a>
+      </div>
       <nav className="nav-links" aria-label="Main navigation">
         <a className={!admin ? 'nav-active' : ''} href="/event">Event</a>
         {!admin && <button className="nav-text-button" onClick={onLookup}>Already registered?</button>}
